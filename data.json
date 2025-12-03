@@ -1,0 +1,30 @@
+[
+  {
+    "bgcolor": "bg-[#ff5757]/10",
+    "color": "text-[#ff5757]",
+    "category": "Reaction",
+    "score": 80,
+    "icon": "./assets/images/icon-reaction.svg"
+  },
+  {
+    "bgcolor": "bg-[#ffb01f]/10",
+    "color": "text-[#ffb01f]",
+    "category": "Memory",
+    "score": 92,
+    "icon": "./assets/images/icon-memory.svg"
+  },
+  {
+    "bgcolor": "bg-[#00bd91]/10",
+    "color": "text-[#00bd91]",
+    "category": "Verbal",
+    "score": 61,
+    "icon": "./assets/images/icon-verbal.svg"
+  },
+  {
+    "bgcolor": "bg-[#1125d4]/10",
+    "color": "text-[#1125d4]",
+    "category": "Visual",
+    "score": 72,
+    "icon": "./assets/images/icon-visual.svg"
+  }
+]

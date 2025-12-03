@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Results summary component</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#ecf2ff] flex items-center justify-center min-h-screen font-custom ">
+  <section class="flex md:flex-row flex-col shadow-xl rounded-2xl">
+    <section class="bg-linear-to-b from-[#7857ff] to-[#2e2be9] items-center flex flex-col max-w-xl w-72 rounded-2xl p-5 text-center z-50">
+      <h2 class="text-[#c8c7ff] text-lg p-4">Your Result</h2>
+      <section class="w-32 h-32 rounded-[50%] text-white bg-linear-to-b from-[#4e21ca] to-[#2421ca00] text-center py-10">
+        <h1 class="font-bold text-5xl">76</h1>
+        <p class="text-xs pt-2 text-[#c8c7ff]">of 100</p>
+      </section>
+      <h3 class="text-white font-semibold text-3xl my-5">Great</h3>
+      <p class="text-[#c8c7ff] text-lg">You scored higher than 65% of the people who have taken these tests.</p>
+    </section>
+    <section class="bg-white p-8 -mt-4 md:-mt-0 md:-ml-2 w-72 rounded-r-2xl rounded-b-2xl">
+      <h2 class="font-semibold text-lg">Summary</h2>
+      <section id="data" class="py-4 flex flex-col md:gap-3 space-y-4 md:space-y-0"></section>
+      <button class="rounded-full bg-[#303b5a] p-3 text-white w-full mt-2 hover:bg-[#2e2be9] hover:cursor-pointer">Continue</button>
+    </section>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
