@@ -1,9 +1,4 @@
-# **README.md**
-
-```markdown
-
 # 📊 Results Summary Component
-
 
 This is a solution to Frontend Mentor's **Results Summary Component** challenge - a responsive web application that displays test results with a clean, modern UI. The project fetches data from a JSON file and dynamically renders score cards for different categories.
 
